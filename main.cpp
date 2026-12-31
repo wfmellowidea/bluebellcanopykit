@@ -6,7 +6,6 @@ extern "C" void serene_willow();
 extern "C" void serene_grove();
 
 int main() {
-    misty_prism::build_difference_array();
     misty_prism::count_sorted_runs();
     misty_prism::detect_binary_palindrome();
     misty_prism::maximum_nesting_depth_parentheses();
