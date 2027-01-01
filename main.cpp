@@ -9,7 +9,6 @@ int main() {
     misty_prism::count_sorted_runs();
     misty_prism::detect_binary_palindrome();
     misty_prism::maximum_nesting_depth_parentheses();
-    misty_prism::build_difference_array();
     misty_prism::partition_labels_last_occurrence();
     lunar_hollow();
     serene_willow();
